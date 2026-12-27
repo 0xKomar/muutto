@@ -1,10 +1,16 @@
-<p align="center"><img src="public/media/logo-goat-256.png" width="120" alt="Pukki, the Muutto goat" /></p>
+# Muutto · Where should I live in Helsinki?
 
-# Muutto — got the job. Now, where to live?
+**2nd place · Exa Internet Butler challenge · Junction 2026 · Espoo**
 
-Muutto helps people moving to the Helsinki region for work find the best place to **rent or buy**, starting from where they will work. You describe the move in one sentence; Muutto ranks postal areas by your real commute and daily life, finds live listings, researches the flat and the landlord, and writes the applications — **every fact links to its source, and nothing is sent without your approval.**
+![Muutto comparing neighbourhoods by commute and amenities on an interactive map](docs/commute.jpg)
 
-Built at Junction 2026 for the Exa “Internet Butler” challenge. Next.js 15 · React · Exa API · OpenAI · Leaflet.
+*From our recorded demo. A newcomer describes their workplace and budget. The map and table show what each neighbourhood would mean for their daily commute.*
+
+**Team** · Igor Komar, Kacper Noweta, Piotr Kowalczyk and Łukasz Kowalski
+
+The prototype goes from a moving brief to a shortlist of homes and bilingual application drafts. Each area can be inspected before choosing a flat. Sending is restricted to a test inbox.
+
+[Demo walkthrough](docs/DEMO-RUNBOOK.md) · [Challenge submission](docs/SUBMISSION.md) · [Original repository](https://github.com/KowaloskiX/muutto)
 
 ## What it does
 - **One sentence in, a ranked move file out (~20–27 s).** Workplace geocoded, candidate postal areas (Statistics Finland Paavo) measured in parallel: transit/car/bike commute (OSRM, Digitransit when configured), shops, schools, daycare, parks, transit stops (OpenStreetMap + city service registers), air quality (FMI), traffic noise (City of Helsinki + Väylävirasto, one daytime LAeq scale), local works and city decisions (Exa).
